@@ -1,0 +1,5 @@
+train: D:/custom_data/train/images
+val: D:/custom_data/val/images
+
+nc: 1  # Number of classes
+names: ["human"]  # Class name
